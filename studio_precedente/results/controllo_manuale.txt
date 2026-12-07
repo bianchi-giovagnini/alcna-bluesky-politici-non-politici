@@ -1,0 +1,38 @@
+=== A. Accordo A-S a quattro classi: 0.467 contro 0.271 per caso, z = 3.6, n = 60
+    accordo tra le esecuzioni del modello: {'modello_A-modello_S': 0.717, 'modello_A-modello_opus': 0.767, 'modello_S-modello_opus': 0.783}
+=== B. Etichetta ufficiale (righe) contro le altre (colonne)
+--- A
+A          Unclear  left  neutral  right
+ufficiale                               
+Unclear          2     5        3      0
+left             1     5        4      0
+neutral          2     4        4      0
+right            6    12        8      4
+--- S
+S          Unclear  left  neutral  right
+ufficiale                               
+Unclear          3     3        3      1
+left             5     3        1      1
+neutral          0     4        5      1
+right            7     7        8      8
+--- modello_A
+modello_A  Unclear  left  neutral  right
+ufficiale                               
+Unclear          1     7        2      0
+left             0    10        0      0
+neutral          1     2        7      0
+right            8    17        4      1
+--- modello_S
+modello_S  Unclear  left  neutral  right
+ufficiale                               
+Unclear          1     7        2      0
+left             0    10        0      0
+neutral          1     5        4      0
+right           13    13        3      1
+--- modello_opus
+modello_opus  Unclear  left  neutral  right
+ufficiale                                  
+Unclear             1     7        2      0
+left                0    10        0      0
+neutral             0     4        6      0
+right               8    14        7      1

@@ -1,0 +1,7 @@
+=== A. Destra ufficiale riletta: 791 utenti {'sinistra': {'n': 382, 'con_ironia': 152}, 'destra': {'n': 42, 'con_ironia': 8}, 'neutrale': {'n': 156, 'con_ironia': 90}, 'incerto': {'n': 211, 'con_ironia': 110}}
+=== B. Quota di destinatari di destra (tra sinistra e destra ufficiali), mediana per utente
+  follow {'sinistra_ufficiale': (0.111, 3208), 'destra_letta_sinistra': (0.161, 329), 'destra_altro': (0.267, 275), 'destra_confermata': (0.301, 24)}
+  like   {'sinistra_ufficiale': (0.153, 3126), 'destra_letta_sinistra': (0.205, 313), 'destra_altro': (0.25, 282), 'destra_confermata': (0.265, 26)}
+=== C. Indice di Coleman della destra
+  ufficiale        {'n_destra': 791, 'follow': 0.021543728703789594, 'like': 0.015071542350325597}
+  solo_confermata  {'n_destra': 42, 'follow': 0.0007003033538876231, 'like': 0.0018839764867369633}

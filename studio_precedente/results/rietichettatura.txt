@@ -1,0 +1,90 @@
+=== A. Etichetta ufficiale (righe) contro etichetta del modello (colonne)
+--- A: 1200 utenti, destra ritrovata 0.037
+new      left  right  neutral  Unclear
+label                                 
+left      251      0       26       23
+right     155     11       56       78
+neutral    41      0      241       18
+Unclear   164      4       90       42
+--- S: 1200 utenti, destra ritrovata 0.040
+new      left  right  neutral  Unclear
+label                                 
+left      250      0       25       25
+right     136     12       68       84
+neutral    40      0      247       13
+Unclear   163      4       92       41
+--- opus: 1200 utenti, destra ritrovata 0.040
+new      left  right  neutral  Unclear
+label                                 
+left      262      0       32        6
+right     138     12       86       64
+neutral    35      0      261        4
+Unclear   165      5      100       30
+--- prompt_classificatore_A: 1200 utenti, destra ritrovata 0.030
+new      left  right  neutral  Unclear  center
+label                                         
+left      260      0       13       23       4
+right     147      9       46       87      11
+neutral    42      0      235       22       1
+Unclear   165      2       67       62       4
+--- inglese_A: 1200 utenti, destra ritrovata 0.047
+new      left  right  neutral  Unclear
+label                                 
+left      270      0       21        9
+right     159     14       66       61
+neutral    43      0      246       11
+Unclear   181      4       83       32
+--- campione_ampio_A: 3000 utenti, destra ritrovata 0.051
+new      left  right  neutral  Unclear
+label                                 
+left      655      1       64       17
+right     415     40      196      140
+neutral   125      1      594       16
+Unclear   439      4      213       80
+--- prompt_classificatore_S: 1200 utenti, destra ritrovata 0.020
+new      left  right  neutral  Unclear  center
+label                                         
+left      251      0       11       35       3
+right     132      6       39      111      12
+neutral    34      0      225       41       0
+Unclear   151      2       61       82       4
+--- inglese_S: 1200 utenti, destra ritrovata 0.040
+new      left  right  neutral  Unclear
+label                                 
+left      261      0       31        8
+right     152     12       79       57
+neutral    44      0      247        9
+Unclear   171      4       94       31
+--- campione_ampio_S: 3000 utenti, destra ritrovata 0.047
+new      left  right  neutral  Unclear
+label                                 
+left      630      1       74       32
+right     368     37      181      205
+neutral   105      1      593       37
+Unclear   408      5      221      102
+=== B. Accordo tra le esecuzioni principali (quattro classi)
+--- A contro S: accordo 0.860
+new      Unclear  left  neutral  right
+new                                   
+Unclear       90    27       41      3
+left          43   553       15      0
+neutral       28     9      376      0
+right          2     0        0     13
+--- A contro opus: accordo 0.834
+new      Unclear  left  neutral  right
+new                                   
+Unclear       67    29       57      8
+left          17   549       45      0
+neutral       15    20      377      1
+right          5     2        0      8
+--- S contro opus: accordo 0.842
+new      Unclear  left  neutral  right
+new                                   
+Unclear       65    44       46      8
+left          14   539       36      0
+neutral       19    16      397      0
+right          6     1        0      9
+=== C. Destra ufficiale: punteggio di destra del modello contro quota di like alla destra
+A: r = 0.266, nullo -0.002 ± 0.062, z = 4.3, n = 247
+S: r = 0.196, nullo -0.004 ± 0.062, z = 3.2, n = 247
+opus: r = 0.139, nullo -0.003 ± 0.063, z = 2.3, n = 247

@@ -1,0 +1,394 @@
+{
+ "A": {
+  "A": {
+   "n": 1200,
+   "tabella": {
+    "left": {
+     "left": 251,
+     "right": 0,
+     "neutral": 26,
+     "Unclear": 23
+    },
+    "right": {
+     "left": 155,
+     "right": 11,
+     "neutral": 56,
+     "Unclear": 78
+    },
+    "neutral": {
+     "left": 41,
+     "right": 0,
+     "neutral": 241,
+     "Unclear": 18
+    },
+    "Unclear": {
+     "left": 164,
+     "right": 4,
+     "neutral": 90,
+     "Unclear": 42
+    }
+   },
+   "destra_ritrovata": 0.03666666666666667
+  },
+  "S": {
+   "n": 1200,
+   "tabella": {
+    "left": {
+     "left": 250,
+     "right": 0,
+     "neutral": 25,
+     "Unclear": 25
+    },
+    "right": {
+     "left": 136,
+     "right": 12,
+     "neutral": 68,
+     "Unclear": 84
+    },
+    "neutral": {
+     "left": 40,
+     "right": 0,
+     "neutral": 247,
+     "Unclear": 13
+    },
+    "Unclear": {
+     "left": 163,
+     "right": 4,
+     "neutral": 92,
+     "Unclear": 41
+    }
+   },
+   "destra_ritrovata": 0.04
+  },
+  "opus": {
+   "n": 1200,
+   "tabella": {
+    "left": {
+     "left": 262,
+     "right": 0,
+     "neutral": 32,
+     "Unclear": 6
+    },
+    "right": {
+     "left": 138,
+     "right": 12,
+     "neutral": 86,
+     "Unclear": 64
+    },
+    "neutral": {
+     "left": 35,
+     "right": 0,
+     "neutral": 261,
+     "Unclear": 4
+    },
+    "Unclear": {
+     "left": 165,
+     "right": 5,
+     "neutral": 100,
+     "Unclear": 30
+    }
+   },
+   "destra_ritrovata": 0.04
+  },
+  "prompt_classificatore_A": {
+   "n": 1200,
+   "tabella": {
+    "left": {
+     "left": 260,
+     "right": 0,
+     "neutral": 13,
+     "Unclear": 23,
+     "center": 4
+    },
+    "right": {
+     "left": 147,
+     "right": 9,
+     "neutral": 46,
+     "Unclear": 87,
+     "center": 11
+    },
+    "neutral": {
+     "left": 42,
+     "right": 0,
+     "neutral": 235,
+     "Unclear": 22,
+     "center": 1
+    },
+    "Unclear": {
+     "left": 165,
+     "right": 2,
+     "neutral": 67,
+     "Unclear": 62,
+     "center": 4
+    }
+   },
+   "destra_ritrovata": 0.03
+  },
+  "inglese_A": {
+   "n": 1200,
+   "tabella": {
+    "left": {
+     "left": 270,
+     "right": 0,
+     "neutral": 21,
+     "Unclear": 9
+    },
+    "right": {
+     "left": 159,
+     "right": 14,
+     "neutral": 66,
+     "Unclear": 61
+    },
+    "neutral": {
+     "left": 43,
+     "right": 0,
+     "neutral": 246,
+     "Unclear": 11
+    },
+    "Unclear": {
+     "left": 181,
+     "right": 4,
+     "neutral": 83,
+     "Unclear": 32
+    }
+   },
+   "destra_ritrovata": 0.04666666666666667
+  },
+  "campione_ampio_A": {
+   "n": 3000,
+   "tabella": {
+    "left": {
+     "left": 655,
+     "right": 1,
+     "neutral": 64,
+     "Unclear": 17
+    },
+    "right": {
+     "left": 415,
+     "right": 40,
+     "neutral": 196,
+     "Unclear": 140
+    },
+    "neutral": {
+     "left": 125,
+     "right": 1,
+     "neutral": 594,
+     "Unclear": 16
+    },
+    "Unclear": {
+     "left": 439,
+     "right": 4,
+     "neutral": 213,
+     "Unclear": 80
+    }
+   },
+   "destra_ritrovata": 0.05056890012642225
+  },
+  "prompt_classificatore_S": {
+   "n": 1200,
+   "tabella": {
+    "left": {
+     "left": 251,
+     "right": 0,
+     "neutral": 11,
+     "Unclear": 35,
+     "center": 3
+    },
+    "right": {
+     "left": 132,
+     "right": 6,
+     "neutral": 39,
+     "Unclear": 111,
+     "center": 12
+    },
+    "neutral": {
+     "left": 34,
+     "right": 0,
+     "neutral": 225,
+     "Unclear": 41,
+     "center": 0
+    },
+    "Unclear": {
+     "left": 151,
+     "right": 2,
+     "neutral": 61,
+     "Unclear": 82,
+     "center": 4
+    }
+   },
+   "destra_ritrovata": 0.02
+  },
+  "inglese_S": {
+   "n": 1200,
+   "tabella": {
+    "left": {
+     "left": 261,
+     "right": 0,
+     "neutral": 31,
+     "Unclear": 8
+    },
+    "right": {
+     "left": 152,
+     "right": 12,
+     "neutral": 79,
+     "Unclear": 57
+    },
+    "neutral": {
+     "left": 44,
+     "right": 0,
+     "neutral": 247,
+     "Unclear": 9
+    },
+    "Unclear": {
+     "left": 171,
+     "right": 4,
+     "neutral": 94,
+     "Unclear": 31
+    }
+   },
+   "destra_ritrovata": 0.04
+  },
+  "campione_ampio_S": {
+   "n": 3000,
+   "tabella": {
+    "left": {
+     "left": 630,
+     "right": 1,
+     "neutral": 74,
+     "Unclear": 32
+    },
+    "right": {
+     "left": 368,
+     "right": 37,
+     "neutral": 181,
+     "Unclear": 205
+    },
+    "neutral": {
+     "left": 105,
+     "right": 1,
+     "neutral": 593,
+     "Unclear": 37
+    },
+    "Unclear": {
+     "left": 408,
+     "right": 5,
+     "neutral": 221,
+     "Unclear": 102
+    }
+   },
+   "destra_ritrovata": 0.04677623261694058
+  }
+ },
+ "B": {
+  "A-S": {
+   "accordo": 0.86,
+   "tabella": {
+    "Unclear": {
+     "Unclear": 90,
+     "left": 27,
+     "neutral": 41,
+     "right": 3
+    },
+    "left": {
+     "Unclear": 43,
+     "left": 553,
+     "neutral": 15,
+     "right": 0
+    },
+    "neutral": {
+     "Unclear": 28,
+     "left": 9,
+     "neutral": 376,
+     "right": 0
+    },
+    "right": {
+     "Unclear": 2,
+     "left": 0,
+     "neutral": 0,
+     "right": 13
+    }
+   }
+  },
+  "A-opus": {
+   "accordo": 0.8341666666666666,
+   "tabella": {
+    "Unclear": {
+     "Unclear": 67,
+     "left": 29,
+     "neutral": 57,
+     "right": 8
+    },
+    "left": {
+     "Unclear": 17,
+     "left": 549,
+     "neutral": 45,
+     "right": 0
+    },
+    "neutral": {
+     "Unclear": 15,
+     "left": 20,
+     "neutral": 377,
+     "right": 1
+    },
+    "right": {
+     "Unclear": 5,
+     "left": 2,
+     "neutral": 0,
+     "right": 8
+    }
+   }
+  },
+  "S-opus": {
+   "accordo": 0.8416666666666667,
+   "tabella": {
+    "Unclear": {
+     "Unclear": 65,
+     "left": 44,
+     "neutral": 46,
+     "right": 8
+    },
+    "left": {
+     "Unclear": 14,
+     "left": 539,
+     "neutral": 36,
+     "right": 0
+    },
+    "neutral": {
+     "Unclear": 19,
+     "left": 16,
+     "neutral": 397,
+     "right": 0
+    },
+    "right": {
+     "Unclear": 6,
+     "left": 1,
+     "neutral": 0,
+     "right": 9
+    }
+   }
+  }
+ },
+ "C": {
+  "A": {
+   "n": 247,
+   "r": 0.2655090450218012,
+   "nullo_media": -0.0022475160299125665,
+   "nullo_sd": 0.06174878812731903,
+   "z": 4.336223740936098
+  },
+  "S": {
+   "n": 247,
+   "r": 0.19631867247760823,
+   "nullo_media": -0.0044160311717194155,
+   "nullo_sd": 0.06215300236006363,
+   "z": 3.2296863550763812
+  },
+  "opus": {
+   "n": 247,
+   "r": 0.13853354839045648,
+   "nullo_media": -0.0027381308528434904,
+   "nullo_sd": 0.06269442059049678,
+   "z": 2.2533373450573677
+  }
+ }
+}

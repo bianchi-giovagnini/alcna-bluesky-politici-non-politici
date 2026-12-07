@@ -1,0 +1,24 @@
+04 posts 1470658 772591
+04 likes_with_authors 4028617 2021820
+05 posts 3580945 1830653
+05 likes_with_authors 12143505 6090062
+06 posts 3429670 1753959
+06 likes_with_authors 12359074 6189294
+{
+ "quota_copie": 0.4958893717682006,
+ "utenti": 16167,
+ "azioni": {
+  "n_like": 14301176,
+  "n_reply": 2405920,
+  "n_original": 1323774,
+  "n_self_reply": 382997,
+  "n_quote": 244511
+ },
+ "azioni_per_mese": {
+  "04": 2794410,
+  "05": 7920715,
+  "06": 7943253
+ },
+ "quota_like": 0.7664747707437377,
+ "like_verso_campione": 0.727919139901201
+}

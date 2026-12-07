@@ -1,0 +1,8 @@
+=== Utenti con almeno 5 like: {'left': 3542, 'right': 726, 'neutral': 7157} ; dimensione dei campioni = 726
+=== A. Somiglianza dentro il gruppo / con l'altro gruppo, media su 100 campioni
+  left     dentro / con right    1.076
+  right    dentro / con left     1.099
+  neutral  dentro / con left     0.836
+  neutral  dentro / con right    0.844
+=== B. Nullo: etichette sinistra/destra rimescolate dentro i quintili del numero di like
+  dentro / tra, media dei due gruppi: osservato 1.087, nullo 1.002, z = 17.4

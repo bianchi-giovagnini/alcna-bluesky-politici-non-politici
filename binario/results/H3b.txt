@@ -1,0 +1,5 @@
+H3b principale politici      like  n=3619 altro gruppo: seguiti 0.475 non seguiti 0.486 oss +0.0107  nullo +0.0001 ± 0.0019  z = +5.7
+H3b principale politici      reply n=2170 altro gruppo: seguiti 0.519 non seguiti 0.530 oss +0.0113  nullo -0.0000 ± 0.0034  z = +3.3
+H3b principale non politici  like  n=6021 altro gruppo: seguiti 0.338 non seguiti 0.399 oss +0.0611  nullo +0.0001 ± 0.0014  z = +45.0
+H3b principale non politici  reply n=3474 altro gruppo: seguiti 0.303 non seguiti 0.344 oss +0.0406  nullo -0.0000 ± 0.0025  z = +16.6
+-> H3b.json

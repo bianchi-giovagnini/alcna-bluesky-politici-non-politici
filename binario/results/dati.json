@@ -1,0 +1,44 @@
+{
+ "record": {
+  "posts_04": {
+   "grezzi": 1470658,
+   "distinti": 772591
+  },
+  "likes_with_authors_04": {
+   "grezzi": 4028617,
+   "distinti": 2021820
+  },
+  "posts_05": {
+   "grezzi": 3580945,
+   "distinti": 1830653
+  },
+  "likes_with_authors_05": {
+   "grezzi": 12143505,
+   "distinti": 6090062
+  },
+  "posts_06": {
+   "grezzi": 3429670,
+   "distinti": 1753959
+  },
+  "likes_with_authors_06": {
+   "grezzi": 12359074,
+   "distinti": 6189294
+  }
+ },
+ "quota_copie": 0.4958893717682006,
+ "utenti": 16167,
+ "azioni": {
+  "n_like": 14301176,
+  "n_reply": 2405920,
+  "n_original": 1323774,
+  "n_self_reply": 382997,
+  "n_quote": 244511
+ },
+ "azioni_per_mese": {
+  "04": 2794410,
+  "05": 7920715,
+  "06": 7943253
+ },
+ "quota_like": 0.7664747707437377,
+ "like_verso_campione": 0.727919139901201
+}

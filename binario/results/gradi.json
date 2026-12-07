@@ -1,0 +1,58 @@
+{
+ "like": {
+  "archi": 1397903,
+  "nodi": 11963,
+  "uscente": {
+   "medio": 119.69372377772069,
+   "mediano": 52.0,
+   "massimo": 3650
+  },
+  "entrante": {
+   "medio": 117.71814736842106,
+   "mediano": 35.0,
+   "massimo": 5727
+  }
+ },
+ "risposte": {
+  "archi": 343280,
+  "nodi": 11467,
+  "uscente": {
+   "medio": 30.658212021077073,
+   "mediano": 13.0,
+   "massimo": 2107
+  },
+  "entrante": {
+   "medio": 31.02114585215977,
+   "mediano": 10.0,
+   "massimo": 2919
+  }
+ },
+ "follow": {
+  "archi": 810974,
+  "nodi": 11975,
+  "uscente": {
+   "medio": 68.48285762540111,
+   "mediano": 38.0,
+   "massimo": 6903
+  },
+  "entrante": {
+   "medio": 68.14334929837828,
+   "mediano": 28.0,
+   "massimo": 4830
+  }
+ },
+ "citazioni": {
+  "archi": 64682,
+  "nodi": 9230,
+  "uscente": {
+   "medio": 8.149426735542397,
+   "mediano": 3.0,
+   "massimo": 241
+  },
+  "entrante": {
+   "medio": 10.144604767879548,
+   "mediano": 2.0,
+   "massimo": 1269
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "n_campione": 726,
+ "utenti": {
+  "left": 3542,
+  "right": 726,
+  "neutral": 7157
+ },
+ "dentro_su_fuori": {
+  "left/right": 1.0760891437530518,
+  "right/left": 1.098752498626709,
+  "neutral/left": 0.835773229598999,
+  "neutral/right": 0.8443655967712402
+ },
+ "nullo_sx_dx": {
+  "osservato": 1.0873306021774711,
+  "nullo_media": 1.002075554479142,
+  "nullo_sd": 0.004899809588953929,
+  "z": 17.399665466700398
+ }
+}

@@ -1,0 +1,13 @@
+H2b principale follow     archi 810974 oss +0.1411  nullo -0.0002 ± 0.0013  z = +109.0 Coleman {'P': 0.14609684757202315, 'N': 0.13645851679921878} verso P da P 0.497, verso N da N 0.645
+H2b principale like       archi 1397903 oss +0.0950  nullo -0.0003 ± 0.0009  z = +109.8 Coleman {'P': 0.10229633409340191, 'N': 0.08872372345134553} verso P da P 0.500, verso N da N 0.597
+H2b principale risposte   archi 343280 oss +0.1322  nullo -0.0005 ± 0.0020  z = +65.3 Coleman {'P': 0.1333512156990809, 'N': 0.1311227785152477} verso P da P 0.477, verso N da N 0.655
+H2b principale citazioni  archi 64682 oss +0.1544  nullo -0.0006 ± 0.0039  z = +39.3 Coleman {'P': 0.14926122617450266, 'N': 0.16000903551582538} verso P da P 0.505, verso N da N 0.649
+   risposte - like oss +0.0372  nullo -0.0000 ± 0.0019  z = +19.6
+   tipo rimescolato dentro nodo oss +0.0372  nullo +0.0091 ± 0.0018  z = +15.6 | nodi con like e risposte 11068 archi 0.996
+   reciprocità follow: stesso 0.425 altro 0.405 oss +0.0196  nullo +0.0000 ± 0.0049  z = +4.0
+   reciprocità like: stesso 0.343 altro 0.306 oss +0.0372  nullo +0.0000 ± 0.0030  z = +12.3
+   reciprocità risposte: stesso 0.584 altro 0.562 oss +0.0225  nullo +0.0001 ± 0.0042  z = +5.3
+   reciprocità citazioni: stesso 0.095 altro 0.074 oss +0.0215  nullo -0.0000 ± 0.0039  z = +5.6
+   per utente politici altro gruppo: like 0.484 risposte 0.503 oss +0.0187  nullo +0.0000 ± 0.0024  z = +8.0
+   per utente non politici altro gruppo: like 0.355 risposte 0.325 oss -0.0299  nullo -0.0000 ± 0.0016  z = -18.3
+-> H2b.json

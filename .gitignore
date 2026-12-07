@@ -1,0 +1,32 @@
+# Dati ricevuti e file derivati: non si pubblicano
+ProjectData/
+student_group_2/
+activity_profiles/
+/etichettatura/
+/results/
+binario/results/estrazione/
+*.csv.gz
+*.jsonl.gz
+*.npz
+etichette_utenti_*.csv
+political_annotations.jsonl
+
+# Pacchetto di etichettatura: testi degli utenti e risposte dei modelli
+etichettatura_llm/input/
+etichettatura_llm/prompt/
+etichettatura_llm/risposte/
+etichettatura_llm/output/
+
+# Chiavi e ambiente
+.env
+*.key
+
+# Python e sistema
+__pycache__/
+*.pyc
+.venv/
+.vs/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

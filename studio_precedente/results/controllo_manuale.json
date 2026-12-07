@@ -1,0 +1,144 @@
+{
+ "A": {
+  "n": 60,
+  "accordo": 0.4666666666666667,
+  "accordo_caso": 0.27055555555555555,
+  "modello": {
+   "modello_A-modello_S": 0.7166666666666667,
+   "modello_A-modello_opus": 0.7666666666666667,
+   "modello_S-modello_opus": 0.7833333333333333
+  }
+ },
+ "B": {
+  "A": {
+   "Unclear": {
+    "Unclear": 2,
+    "left": 5,
+    "neutral": 3,
+    "right": 0
+   },
+   "left": {
+    "Unclear": 1,
+    "left": 5,
+    "neutral": 4,
+    "right": 0
+   },
+   "neutral": {
+    "Unclear": 2,
+    "left": 4,
+    "neutral": 4,
+    "right": 0
+   },
+   "right": {
+    "Unclear": 6,
+    "left": 12,
+    "neutral": 8,
+    "right": 4
+   }
+  },
+  "S": {
+   "Unclear": {
+    "Unclear": 3,
+    "left": 3,
+    "neutral": 3,
+    "right": 1
+   },
+   "left": {
+    "Unclear": 5,
+    "left": 3,
+    "neutral": 1,
+    "right": 1
+   },
+   "neutral": {
+    "Unclear": 0,
+    "left": 4,
+    "neutral": 5,
+    "right": 1
+   },
+   "right": {
+    "Unclear": 7,
+    "left": 7,
+    "neutral": 8,
+    "right": 8
+   }
+  },
+  "modello_A": {
+   "Unclear": {
+    "Unclear": 1,
+    "left": 7,
+    "neutral": 2,
+    "right": 0
+   },
+   "left": {
+    "Unclear": 0,
+    "left": 10,
+    "neutral": 0,
+    "right": 0
+   },
+   "neutral": {
+    "Unclear": 1,
+    "left": 2,
+    "neutral": 7,
+    "right": 0
+   },
+   "right": {
+    "Unclear": 8,
+    "left": 17,
+    "neutral": 4,
+    "right": 1
+   }
+  },
+  "modello_S": {
+   "Unclear": {
+    "Unclear": 1,
+    "left": 7,
+    "neutral": 2,
+    "right": 0
+   },
+   "left": {
+    "Unclear": 0,
+    "left": 10,
+    "neutral": 0,
+    "right": 0
+   },
+   "neutral": {
+    "Unclear": 1,
+    "left": 5,
+    "neutral": 4,
+    "right": 0
+   },
+   "right": {
+    "Unclear": 13,
+    "left": 13,
+    "neutral": 3,
+    "right": 1
+   }
+  },
+  "modello_opus": {
+   "Unclear": {
+    "Unclear": 1,
+    "left": 7,
+    "neutral": 2,
+    "right": 0
+   },
+   "left": {
+    "Unclear": 0,
+    "left": 10,
+    "neutral": 0,
+    "right": 0
+   },
+   "neutral": {
+    "Unclear": 0,
+    "left": 4,
+    "neutral": 6,
+    "right": 0
+   },
+   "right": {
+    "Unclear": 8,
+    "left": 14,
+    "neutral": 7,
+    "right": 1
+   }
+  }
+ }
+}

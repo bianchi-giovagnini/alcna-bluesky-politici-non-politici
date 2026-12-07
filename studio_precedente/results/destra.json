@@ -1,0 +1,70 @@
+{
+ "A": {
+  "sinistra": {
+   "n": 382,
+   "con_ironia": 152
+  },
+  "destra": {
+   "n": 42,
+   "con_ironia": 8
+  },
+  "neutrale": {
+   "n": 156,
+   "con_ironia": 90
+  },
+  "incerto": {
+   "n": 211,
+   "con_ironia": 110
+  }
+ },
+ "B": {
+  "follow": {
+   "sinistra_ufficiale": {
+    "mediana": 0.1111111111111111,
+    "n": 3208
+   },
+   "destra_letta_sinistra": {
+    "mediana": 0.16129032258064516,
+    "n": 329
+   },
+   "destra_altro": {
+    "mediana": 0.26666666666666666,
+    "n": 275
+   },
+   "destra_confermata": {
+    "mediana": 0.3005681818181818,
+    "n": 24
+   }
+  },
+  "like": {
+   "sinistra_ufficiale": {
+    "mediana": 0.15314351547070443,
+    "n": 3126
+   },
+   "destra_letta_sinistra": {
+    "mediana": 0.20512820512820512,
+    "n": 313
+   },
+   "destra_altro": {
+    "mediana": 0.25,
+    "n": 282
+   },
+   "destra_confermata": {
+    "mediana": 0.26466973886328726,
+    "n": 26
+   }
+  }
+ },
+ "C": {
+  "ufficiale": {
+   "n_destra": 791,
+   "follow": 0.021543728703789594,
+   "like": 0.015071542350325597
+  },
+  "solo_confermata": {
+   "n_destra": 42,
+   "follow": 0.0007003033538876231,
+   "like": 0.0018839764867369633
+  }
+ }
+}

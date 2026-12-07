@@ -1,0 +1,39 @@
+=== A. {
+ "n": {
+  "neutral": 8047,
+  "left": 3970,
+  "Unclear": 3359,
+  "right": 791
+ },
+ "quota": {
+  "neutral": 0.49774231459145174,
+  "left": 0.24556194717634688,
+  "Unclear": 0.20776891198119626,
+  "right": 0.04892682625100513
+ },
+ "max_sotto_0.05": {
+  "Unclear": 0.9279547484370348,
+  "left": 0.0,
+  "neutral": 0.0,
+  "right": 0.0
+ },
+ "max_minimo": {
+  "Unclear": 0.0,
+  "left": 0.523,
+  "neutral": 0.5,
+  "right": 0.542
+ },
+ "tutti_zero_incerti": 0.33045549270616253
+}
+=== B. Accordo con le etichette ufficiali 1200
+A {'quattro_classi': (0.559, 0.289, 20.2), 'due_classi': (0.731, 0.459, 18.9)} {'P': 0.56, 'N': 0.3, 'U': 0.14}
+S {'quattro_classi': (0.566, 0.288, 21.3), 'due_classi': (0.717, 0.451, 17.8)} {'P': 0.5566666666666666, 'N': 0.30666666666666664, 'U': 0.13666666666666666}
+opus {'quattro_classi': (0.594, 0.306, 22.3), 'due_classi': (0.748, 0.471, 18.4)} {'P': 0.5666666666666667, 'N': 0.3333333333333333, 'U': 0.1}
+=== C. Incerti confermati
+A -> S 0.559
+A -> opus 0.416
+S -> opus 0.399
+=== D. Controllo a mano
+ufficiale A {'accordo': 0.6097560975609756, 'atteso_per_caso': 0.5669244497323022, 'n': 41, 'tabella': {'N': {'N': 4, 'P': 12}, 'P': {'N': 4, 'P': 21}}}
+ufficiale S {'accordo': 0.631578947368421, 'atteso_per_caso': 0.5623268698060941, 'n': 38, 'tabella': {'N': {'N': 5, 'P': 9}, 'P': {'N': 5, 'P': 19}}}
+A S {'accordo': 0.7894736842105263, 'atteso_per_caso': 0.5332409972299169, 'n': 38, 'tabella': {'N': {'N': 10, 'P': 3}, 'P': {'N': 5, 'P': 20}}}

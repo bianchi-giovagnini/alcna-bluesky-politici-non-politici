@@ -1,0 +1,5 @@
+post in inglese: 105476 (95.1%)
+neutrali_contro_politici / neutrali: ice, bluesky, era, art, i'm, cream, game, team, bsky, friend, follow, someone, privacy, app, some, friends, post, invite, posts, dev
+neutrali_contro_politici / politici: trump, court, trans, desantis, gop, biden, supreme, abortion, rights, conservative, anti, white, right, republican, scotus, state, democracy, capitalism, republicans, against
+incerti_contro_etichettati / incerti: musk, biden, elon, rfk, russia, liberals, russian, putin, war, speech, liberal, coup, nazi, trump, guy, nazis, political, government, think, prigozhin
+incerti_contro_etichettati / etichettati: https, bsky, love, art, book, friend, today, day, morning, thanks, ice, era, follow, comics, link, summit, wonderful, amazing, cream, friends
